@@ -5,9 +5,9 @@ count:
   orgs: true
 show: [about, summary, languages, weekly]
 look:
-  style: dotmatrix
-  color: blue
-  background: 0b0b18
+  style: classic
+  color: github
+  background: none
 cards:
   languages:
     layout: list
