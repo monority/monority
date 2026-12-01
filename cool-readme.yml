@@ -6,8 +6,8 @@ count:
 show: [about, summary, languages, weekly]
 look:
   style: dotmatrix
-  color: amber
-  background: 0d0b07
+  color: blue
+  background: 0b0b18
 cards:
   languages:
     layout: list
