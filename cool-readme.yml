@@ -10,7 +10,6 @@ look:
   background: none
 cards:
   languages:
-    layout: list
     hide: [HTML, CSS]
     count: 6
   summary:
@@ -18,10 +17,7 @@ cards:
   about:
     headline: "Hi, I'm *Ronan*"
     lines:
-      - "Front-end developer in Lille."
-      - "React, Next.js, Node.js and TypeScript."
-      - "Game mods, Source maps, music and sport."
+      - "Front-end developer in Lille, building fast, clean interfaces."
     facts:
       "Based in": "Lille, France"
-      "Focus": "Front-end"
       "Open to": "CDI / Freelance"
