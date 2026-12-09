@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ronanchenu.vercel.app/" target="_blank" rel="noopener">
+  <a href="https://www.monority.dev/" target="_blank" rel="noopener">
     <img alt="Monority" src="https://img.shields.io/badge/Monority-7C3AED?style=flat&logo=vercel&logoColor=white" />
   </a>
   <a href="https://github.com/monority" target="_blank" rel="noopener">
@@ -17,6 +17,9 @@
   </a>
   <a href="https://www.nexusmods.com/profile/monority" target="_blank" rel="noopener">
     <img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus%20Mods-E6832B?style=flat&logoColor=white" />
+  </a>
+  <a href="https://www.curseforge.com/members/monority/projects" target="_blank" rel="noopener">
+    <img alt="CurseForge" src="https://img.shields.io/badge/CurseForge-F16436?style=flat&logo=curseforge&logoColor=white" />
   </a>
   <a href="https://steamcommunity.com/id/monority/" target="_blank" rel="noopener">
     <img alt="Steam" src="https://img.shields.io/badge/Steam-1B2838?style=flat&logo=steam&logoColor=white" />
